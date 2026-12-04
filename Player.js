@@ -42,11 +42,11 @@ export default class Player {
     initPlayerInput() {
         document.addEventListener("keydown", (e) => {
             console.log(e.key);
-            this.keyMap.set(e.key, true);
+            this.keyMap.set(e.key.toLowerCase(), true);
         });
         document.addEventListener("keyup", (e) => {
             console.log(e.key);
-            this.keyMap.set(e.key, false);
+            this.keyMap.set(e.key.toLowerCase(), false);
         });
     }
 }
